@@ -1,0 +1,5 @@
+crypto:
+  # 256-bit (32-byte) master key, base64-encoded
+  # In production, override via environment variable: CRYPTO_MASTER_KEY
+  # or use a secrets manager (e.g., HashiCorp Vault, AWS Secrets Manager)
+  master-key: dGhpcyBpcyBhIDMyLWJ5dGUga2V5ISEhMTIzNDU2Nzg=
