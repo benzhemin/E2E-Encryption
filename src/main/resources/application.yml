@@ -3,3 +3,15 @@ crypto:
   # In production, override via environment variable: CRYPTO_MASTER_KEY
   # or use a secrets manager (e.g., HashiCorp Vault, AWS Secrets Manager)
   master-key: dGhpcyBpcyBhIDMyLWJ5dGUga2V5ISEhMTIzNDU2Nzg=
+  session:
+    ttl-minutes: 5
+    max-active: 1000
+
+spring:
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 12MB
+
+cors:
+  allowed-origins: http://localhost:5173

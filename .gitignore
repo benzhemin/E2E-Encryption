@@ -1,3 +1,43 @@
 .gradle/
 build/
+out/
 !gradle/wrapper/gradle-wrapper.jar
+
+# IntelliJ IDEA / JetBrains
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# MacOS
+.DS_Store
+
+# Logs
+logs/
+*.log
+
+# Runtime data
+tmp/
+*.tmp
+
+# Frontend dependencies and builds
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+
+# Coverage / reports
+coverage/
+*.lcov
+
+# Environment / secrets
+.env
+.env.*
+
+# VSCode
+.vscode/
